@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="Sharp-SoundTouch.AutoGen/Sharp-SoundTouch.AutoGen.csproj" />
+  <Project Path="Sharp-SoundTouch/Sharp-SoundTouch.csproj" />
+</Solution>
